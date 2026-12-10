@@ -1,6 +1,8 @@
 # BMI-7302_Paper-Presentation_References
 References for BMI 7302 Paper Presentation- From Literature to Discovery- A Knowledge Graph Framework Linking Social Determinants of Health, the Microbiome, and Chronic Disease
 
+Abu-Salih, B., Al-Qurishi, M., Alweshah, M., Al-Smadi, M., Alfayez, R., & Saadeh, H. (2023). Healthcare knowledge graph construction: A systematic review of the state-of-the-art, open issues, and opportunities. Journal of big data, 10(1), 81. https://doi.org/10.1186/s40537-023-00774-9
+
 Alvidrez, J., Castille, D., Laude-Sharp, M., Rosario, A., & Tabor, D. (2019). The National Institute on Minority Health and Health Disparities Research Framework. American journal of public health, 109(S1), S16–S20. https://doi.org/10.2105/AJPH.2018.304883
 
 Amato, K. R., Arrieta, M. C., Azad, M. B., Bailey, M. T., Broussard, J. L., Bruggeling, C. E., Claud, E. C., Costello, E. K., Davenport, E. R., Dutilh, B. E., Swain Ewald, H. A., Ewald, P., Hanlon, E. C., Julion, W., Keshavarzian, A., Maurice, C. F., Miller, G. E., Preidis, G. A., Segurel, L., Singer, B., … Kuzawa, C. W. (2021). The human gut microbiome and health inequities. Proceedings of the National Academy of Sciences of the United States of America, 118(25), e2017947118. https://doi.org/10.1073/pnas.2017947118
